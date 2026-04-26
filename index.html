@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ceylin SAĞ — Kişisel Web Sitesi</title>
+  <meta name="description" content="Ceylin SAĞ kişisel web sitesi — Portfolyo, yetenekler ve iletişim." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── NAVBAR ── -->
+  <header class="site-header">
+    <nav class="navbar" id="navbar">
+      <a class="brand" href="#hero">Ceylin SAĞ</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Menüyü aç/kapat">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="#hero">Giriş</a></li>
+        <li><a class="nav-link" href="#hakkimda">Hakkımda</a></li>
+        <li><a class="nav-link" href="#portfolyo">Portfolyo</a></li>
+        <li><a class="nav-link" href="#yetenekler">Yetenekler</a></li>
+        <li><a class="nav-link" href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Öğrenci & Web Geliştirici
+        </div>
+        <h1>Merhaba, ben<br><span>Ceylin SAĞ</span></h1>
+        <p class="hero-desc">
+          Abdülhamit Han Çok Programlı Anadolu Meslek Lisesi öğrencisiyim.
+          Modern web teknolojileriyle yaratıcı ve kullanıcı dostu projeler geliştiriyorum.
+        </p>
+        <div class="hero-actions">
+          <a href="#portfolyo" class="btn-primary">Projelerimi Gör</a>
+          <a href="#iletisim" class="btn-outline">İletişime Geç</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── HAKKIMDA ── -->
+  <section class="section" id="hakkimda">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Hakkımda</p>
+        <h2 class="section-title">Kim olduğumu öğren</h2>
+        <p class="section-desc">Teknolojiye olan ilgim beni web geliştirme dünyasına taşıdı.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text fade-up">
+          <p>
+            Merhaba! Ben <strong>Ceylin SAĞ</strong>. Ankara'da doğdum, 2013 yılında
+            İzmir'e taşındım ve hâlâ burada yaşıyorum. Abdülhamit Han Çok Programlı
+            Anadolu Meslek Lisesi'nde <strong>Grafik Tasarım ve Fotoğrafçılık</strong>
+            bölümünde öğrenim görüyorum.
+          </p>
+          <p>
+            Resim yapmak, müzik dinlemek ve bilgisayarla ilgilenmek en büyük
+            tutkularım. Bilgisayar aracılığıyla <strong>afiş, poster ve gazete</strong>
+            gibi tasarımlar üretmekten büyük keyif alıyorum.
+          </p>
+          <p>
+            Grafik tasarım birikimimi web teknolojileriyle birleştirerek hem estetik
+            hem de işlevsel dijital deneyimler yaratmayı hedefliyorum.
+          </p>
+        </div>
+
+        <div class="about-stats fade-up">
+          <div class="stat-card">
+            <span class="stat-number">İzmir</span>
+            <span class="stat-label">Yaşadığım Şehir</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">2013</span>
+            <span class="stat-label">İzmir'e Taşındım</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">🎨</span>
+            <span class="stat-label">Grafik Tasarım</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">📷</span>
+            <span class="stat-label">Fotoğrafçılık</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── PORTFOLYO ── -->
+  <section class="section" id="portfolyo">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Portfolyo</p>
+        <h2 class="section-title">Projelerim</h2>
+        <p class="section-desc">Geliştirdiğim ve üzerinde çalıştığım projelere göz at.</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje1.jpg" alt="Proje 1" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Grafik Tasarım</span>
+            <h3>Proje 1</h3>
+            <p>Grafik tasarım çalışması. Kompozisyon ve renk dengesi ön planda.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje2.jpg" alt="Proje 2" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Tasarım</span>
+            <h3>Proje 2</h3>
+            <p>Dijital ortamda üretilmiş özgün tasarım çalışması.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje3.jpg" alt="Proje 3" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Tasarım</span>
+            <h3>Proje 3</h3>
+            <p>Yaratıcı görsel tasarım çalışması.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje4.jpg" alt="Proje 4" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Tasarım</span>
+            <h3>Proje 4</h3>
+            <p>Dijital tasarım ve görsel kompozisyon çalışması.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje5.jpg" alt="Proje 5" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Grafik Tasarım</span>
+            <h3>Proje 5</h3>
+            <p>Afiş ve poster tasarımı çalışması.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje6.jpg" alt="Proje 6" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Tasarım</span>
+            <h3>Proje 6</h3>
+            <p>Özgün görsel tasarım ve kompozisyon çalışması.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje7.jpg" alt="Proje 7" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Grafik Tasarım</span>
+            <h3>Proje 7</h3>
+            <p>Dijital ortamda üretilmiş yaratıcı tasarım projesi.</p>
+          </div>
+        </div>
+
+        <div class="portfolio-card fade-up">
+          <div class="portfolio-thumb">
+            <img src="img/proje8.jpg" alt="Proje 8" />
+          </div>
+          <div class="portfolio-body">
+            <span class="portfolio-tag">Tasarım</span>
+            <h3>Proje 8</h3>
+            <p>Görsel tasarım ve yaratıcı çalışma.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── YETENEKLER ── -->
+  <section class="section" id="yetenekler">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">Yetenekler</p>
+        <h2 class="section-title">Neler biliyorum?</h2>
+        <p class="section-desc">Programlama dilleri ve kullandığım araçlar.</p>
+      </div>
+
+      <div class="skills-grid">
+
+        <div class="fade-up">
+          <div class="skills-group">
+            <h3>Programlama Dilleri</h3>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">
+                  <!-- HTML5 icon -->
+                  <svg class="skill-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z" fill="#E34F26"/></svg>
+                  HTML5
+                </span>
+                <span class="skill-pct">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">
+                  <!-- CSS3 icon -->
+                  <svg class="skill-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.413z" fill="#1572B6"/></svg>
+                  CSS3
+                </span>
+                <span class="skill-pct">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">
+                  <!-- JavaScript icon -->
+                  <svg class="skill-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z" fill="#F7DF1E"/></svg>
+                  JavaScript
+                </span>
+                <span class="skill-pct">65%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="65"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span class="skill-name">
+                  <!-- Python icon -->
+                  <svg class="skill-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05L0 11.97l.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09-.33.22zM21.1 6.11l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.04zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08-.33.23z" fill="#3776AB"/></svg>
+                  Python (Temel)
+                </span>
+                <span class="skill-pct">40%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="40"></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="fade-up">
+          <div class="skills-group">
+            <h3>Araçlar & Teknolojiler</h3>
+            <div class="tools-grid">
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.583 12l-.002.001-5.506 5.505-.068.068-1.528-1.528 4.044-4.046-4.044-4.045 1.528-1.528.068.068 5.508 5.505zm-6.72 0l-.003.001-5.505 5.505-.068.068L3.759 16.046 7.803 12 3.759 7.955l1.528-1.528.068.068L10.86 11.999zm9.72-9H3.417A.417.417 0 003 3.417v17.166c0 .23.187.417.417.417h17.166c.23 0 .417-.187.417-.417V3.417A.417.417 0 0020.583 3z" fill="#007ACC"/></svg>
+                Visual Studio Code
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M23.546 10.93L13.067.452a1.55 1.55 0 00-2.188 0L8.708 2.627l2.76 2.76a1.838 1.838 0 012.327 2.341l2.658 2.66a1.838 1.838 0 011.951 3.014 1.835 1.835 0 01-2.597-2.562L13.15 8.537v6.822a1.842 1.842 0 01.48 3.57 1.835 1.835 0 01-1.41-3.397V8.364a1.838 1.838 0 01-.996-2.41L8.49 3.196 1.211 10.48a1.55 1.55 0 000 2.185l10.478 10.479a1.555 1.555 0 002.189 0l9.668-9.67a1.549 1.549 0 000-2.544z" fill="#F05032"/></svg>
+                Git & GitHub
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 22.525H0l12-21.05 12 21.05z" fill="#000"/></svg>
+                Vercel
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5.499 18.438c.59-1.377 2.254-2.486 4.064-2.486.36 0 .71.044 1.047.127l-5.111-5.112a7.498 7.498 0 00-.127 1.047c0 1.809 1.108 3.474 2.486 4.064L5.5 18.436zm13.003-12.877c-.59 1.377-2.255 2.486-4.064 2.486-.36 0-.71-.044-1.047-.127l5.111 5.111c.083-.336.127-.687.127-1.047 0-1.81-1.108-3.474-2.486-4.064l.36-2.359zM12 .5C5.649.5.5 5.649.5 12S5.649 23.5 12 23.5 23.5 18.351 23.5 12 18.351.5 12 .5zm0 4.055a7.445 7.445 0 015.268 2.178L7.178 17.267A7.445 7.445 0 014.555 12C4.555 7.895 7.895 4.555 12 4.555zm0 14.89a7.445 7.445 0 01-5.268-2.178l10.09-10.09A7.445 7.445 0 0119.445 12c0 4.105-3.34 7.445-7.445 7.445z" fill="#F24E1E"/></svg>
+                Figma
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h24v24H0V0zm12 18.17l-4.07-4.08L7 15l5 5 5-5-1.93-.91L12 18.17zM12 5.83l4.07 4.08L17 9l-5-5-5 5 1.93.91L12 5.83z" fill="#4285F4"/></svg>
+                Chrome DevTools
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm.6 14.4h-1.2v-6h1.2v6zm0-7.8h-1.2V7.2h1.2v1.4z" fill="#CC785C"/></svg>
+                ChatGPT / Claude
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 5h18v2H3zm0 6h18v2H3zm0 6h18v2H3z" fill="#38BDF8"/></svg>
+                Responsive Design
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M2 19h20v2H2zm4.293-7.121l1.414-1.414L11 13.757V3h2v10.757l3.293-3.292 1.414 1.414L12 17.586z" fill="#06B6D4"/></svg>
+                CSS Flexbox
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M3 3v8h8V3H3zm6 6H5V5h4v4zm-6 4v8h8v-8H3zm6 6H5v-4h4v4zm4-16v8h8V3h-8zm6 6h-4V5h4v4zm-6 4v8h8v-8h-8zm6 6h-4v-4h4v4z" fill="#A855F7"/></svg>
+                CSS Grid
+              </span>
+              <span class="tool-badge">
+                <svg class="tool-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M13.432 2a1.49 1.49 0 011.232.655l7.568 11.25A1.49 1.49 0 0121 16.25H3a1.49 1.49 0 01-1.232-2.345l7.568-11.25A1.49 1.49 0 0110.568 2h2.864zM12 4.5l-6.4 9.5h12.8L12 4.5zm0 5.5a1 1 0 110 2 1 1 0 010-2zm0-3a1 1 0 01.993.883L13 8v2a1 1 0 01-1.993.117L11 10V8a1 1 0 011-1z" fill="#10B981"/></svg>
+                REST API
+              </span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider" />
+
+  <!-- ── İLETİŞİM ── -->
+  <section class="section" id="iletisim">
+    <div class="container">
+      <div class="fade-up">
+        <p class="section-label">İletişim</p>
+        <h2 class="section-title">Benimle iletişime geç</h2>
+        <p class="section-desc">Herhangi bir sorun, proje fikri veya iş birliği için mesaj gönderebilirsin.</p>
+      </div>
+
+      <div class="contact-layout fade-up">
+
+        <div class="contact-info">
+          <h3>Hadi konuşalım!</h3>
+          <p>
+            Yeni fırsatlara ve iş birliklerine her zaman açığım.
+            Formu doldurabilir ya da doğrudan e-posta atabilirsin.
+          </p>
+
+          <div class="contact-detail">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+            sagcyln@gmail.com
+          </div>
+
+          <div class="contact-detail">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+            Abdülhamit Han Ç.P.A.M.L.
+          </div>
+
+          <div class="contact-detail">
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+            Yanıt süresi: 1–2 gün
+          </div>
+        </div>
+
+        <div class="contact-form-box">
+          <div class="cf-row">
+            <div class="cf-field">
+              <label class="cf-label">Ad</label>
+              <input class="cf-input" type="text" placeholder="Adınız" />
+            </div>
+            <div class="cf-field">
+              <label class="cf-label">Soyad</label>
+              <input class="cf-input" type="text" placeholder="Soyadınız" />
+            </div>
+          </div>
+
+          <div class="cf-field">
+            <label class="cf-label">E-posta</label>
+            <input class="cf-input" type="email" placeholder="ornek@mail.com" />
+          </div>
+
+          <div class="cf-divider"></div>
+
+          <div class="cf-field">
+            <label class="cf-label">Mesaj</label>
+            <textarea class="cf-input cf-textarea" placeholder="Mesajınızı buraya yazın..."></textarea>
+          </div>
+
+          <button class="cf-btn" id="sendBtn" onclick="handleSend()">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+              <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+            <span id="btnText">Mesajı Gönder</span>
+          </button>
+
+          <div class="cf-success" id="successMsg">
+            Mesajınız alındı! En kısa sürede geri döneceğim.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Ceylin SAĞ — Tüm hakları saklıdır.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
